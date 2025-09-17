@@ -1,0 +1,11 @@
+{
+  "name": "@pnpm-test/client",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "@pnpm-test/ui": "workspace:*"
+  },
+  "nx": {
+    "name": "client"
+  }
+}

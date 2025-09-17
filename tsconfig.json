@@ -11,6 +11,12 @@
     },
     {
       "path": "./packages/internal"
+    },
+    {
+      "path": "./apps/client-e2e"
+    },
+    {
+      "path": "./apps/client"
     }
   ],
   "ts-node": {
