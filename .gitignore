@@ -48,3 +48,7 @@ vitest.config.*.timestamp*
 
 storybook-static
 test-output
+
+# Next.js
+.next
+out

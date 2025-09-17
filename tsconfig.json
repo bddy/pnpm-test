@@ -17,6 +17,12 @@
     },
     {
       "path": "./apps/client"
+    },
+    {
+      "path": "./apps/client-next-e2e"
+    },
+    {
+      "path": "./apps/client-next"
     }
   ],
   "ts-node": {
